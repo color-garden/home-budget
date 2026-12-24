@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://color-garden.github.io/home-budget/sitemap.xml
